@@ -1,0 +1,15 @@
+| Feature         | Next.js Concept         |
+| --------------- | ----------------------- |
+| Home page       | SSG                     |
+| Product listing | ISR                     |
+| Product details | SSR / Dynamic rendering |
+| Search          | CSR                     |
+| Login/Register  | Forms + Validation      |
+| Dashboard       | Protected routes        |
+| API             | Route Handlers          |
+| Layout          | App Router              |
+| Loading         | loading.tsx             |
+| Errors          | error.tsx               |
+| 404             | not-found.tsx           |
+| Dynamic routes  | `[id]`                  |
+| Middleware      | Authentication          |
